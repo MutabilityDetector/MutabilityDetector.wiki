@@ -1,12 +1,8 @@
-#summary Details of contact details for project members
-
-=Google Group=
+### Google Group
   * Group name: mutability-detector  
   * Group home page: http://groups.google.com/group/mutability-detector  
   * Group email address mutability-detector@googlegroups.com  
 
 
-=Project member's contact details=
-
-==Grundlefleck (owner)==
- E-Mail: Grundlefleck@gmail.com
+### Grundlefleck (owner)
+    e-Mail: Grundlefleck@gmail.com
