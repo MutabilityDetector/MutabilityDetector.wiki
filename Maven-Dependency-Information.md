@@ -2,10 +2,7 @@
 
 Mutability Detector and Mutability Detector 4 FindBugs are now available with Maven (and compatible build tools) from Maven Central.
 
-
-= Mutability Detector =
-
-
+# Mutability Detector
     <dependency>
         <groupId>org.mutabilitydetector</groupId>
         <artifactId>MutabilityDetector</artifactId>
@@ -13,14 +10,12 @@ Mutability Detector and Mutability Detector 4 FindBugs are now available with Ma
         <scope>test</scope>
     </dependency>
 
-
 For users of other dependency/build tools, the relevant information is:
 
 || Group ID	|| Artifact ID	|| Version ||
 || org.mutabilitydetector	|| !MutabilityDetector	|| 0.8 ||
 
-= Mutability Detector 4 !FindBugs=
-
+#Mutability Detector 4 FindBugs
     <dependency>
         <groupId>org.mutabilitydetector</groupId>
         <artifactId>MutabilityDetector4FindBugs</artifactId>
