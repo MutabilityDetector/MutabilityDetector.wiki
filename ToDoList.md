@@ -1,4 +1,6 @@
-# Quick 'n' dirty list of things that need done
+
+# Quick n dirty list of things that need done
+
 (in no particular order)
 
  * Create a video to show off the unit testing capability of the tool
