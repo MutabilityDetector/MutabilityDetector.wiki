@@ -12,8 +12,10 @@ Mutability Detector and Mutability Detector 4 FindBugs are now available with Ma
 
 For users of other dependency/build tools, the relevant information is:
 
-|| Group ID	|| Artifact ID	|| Version ||
-|| org.mutabilitydetector	|| !MutabilityDetector	|| 0.8 ||
+| Group ID                     | Artifact ID       | Version |
+|:-----------------------------|:------------------|:--------|
+| org.mutabilitydetector       |MutabilityDetector | 0.8     |    
+
 
 #Mutability Detector 4 FindBugs
     <dependency>
@@ -26,5 +28,7 @@ For users of other dependency/build tools, the relevant information is:
 
 For users of other dependency/build tools, the relevant information is:
 
-|| Group ID	|| Artifact ID	|| Version ||
-|| org.mutabilitydetector	|| !MutabilityDetector4FindBugs	|| 0.2.3 ||
+| Group ID                     | Artifact ID                 | Version |
+|:-----------------------------|:----------------------------|:--------|
+| org.mutabilitydetector       | MutabilityDetector4FindBugs | 0.2.3   |  
+
