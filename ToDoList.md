@@ -1,9 +1,7 @@
-#summary Quick 'n' dirty list of things that need done.
-#labels Phase-Requirements,Phase-Implementation
-= To-Do List =
+# Quick 'n' dirty list of things that need done.
+
+# To-Do List
 (in no particular order)
-
-
 
  * Create a video to show off the unit testing capability of the tool
  * Add code location information to the verbose output, keep reason string constant.
