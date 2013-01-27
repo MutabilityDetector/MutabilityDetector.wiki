@@ -6,7 +6,7 @@ Mutability Detector and Mutability Detector 4 FindBugs are now available with Ma
     <dependency>
         <groupId>org.mutabilitydetector</groupId>
         <artifactId>MutabilityDetector</artifactId>
-        <version>0.8</version>
+        <version>0.9</version>
         <scope>test</scope>
     </dependency>
 
@@ -14,7 +14,7 @@ For users of other dependency/build tools, the relevant information is:
 
 | Group ID                     | Artifact ID       | Version |
 |:-----------------------------|:------------------|:--------|
-| org.mutabilitydetector       |MutabilityDetector | 0.8     |    
+| org.mutabilitydetector       |MutabilityDetector | 0.9     |    
 
 
 #Mutability Detector 4 FindBugs
