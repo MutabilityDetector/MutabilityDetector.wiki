@@ -1,1 +1,1 @@
-Documentation and instructions on getting started are available [here](http://mutabilitydetector.github.io/MutabilityDetector/mvn-site/apidocs/org/mutabilitydetector/unittesting/MutabilityAssert.html).
+Documentation and instructions on getting started are available [here](https://www.javadoc.io/page/org.mutabilitydetector/MutabilityDetector/latest/org/mutabilitydetector/unittesting/MutabilityAssert.html).
